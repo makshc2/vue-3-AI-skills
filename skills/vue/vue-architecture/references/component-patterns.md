@@ -340,7 +340,7 @@ const emit = defineEmits<{
 
 | Anti-Pattern | Problem | Solution |
 |-------------|---------|----------|
-| God component (500+ LOC) | Untestable, hard to modify | Split into container + children |
+| God component (several owners, integration points, fast growth) | Untestable, hard to modify | Split into container + children |
 | Business logic in template | Can't unit test | Move to composable/computed |
 | Prop drilling 3+ levels deep | Fragile, verbose | `provide/inject` or Pinia store |
 | Component fetches its own data AND renders | Mixing concerns | Smart/dumb split |

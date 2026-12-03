@@ -131,7 +131,7 @@ Check the current stability note on react.dev before relying on it in production
 ## 9) Custom hooks
 
 - Name starts with `use`; it must call at least one hook, otherwise write a plain function.
-- Extract a hook to share *stateful logic*, not to shorten a component.
+- Extract a hook to share stateful logic or to own state and side effects that belong together. Keep it focused on that responsibility. Never extract it solely to shorten a component or to hide a whole scenario in one large hook.
 - Return a stable, narrow shape (object with named fields) and keep side effects explicit.
 
 ## 10) Memoization and the React Compiler

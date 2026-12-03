@@ -32,6 +32,7 @@ Do not preload everything. Open at most 1–2 files that match the task:
 - Vite + React Compiler setup → [`references/setup.md`](references/setup.md)
 - Forms, Actions, `useActionState`, `useOptimistic` → [`references/forms-and-actions.md`](references/forms-and-actions.md)
 - Context, composition, lifting state → [`references/composition.md`](references/composition.md)
+- Component growth, ownership, review → [`references/component-responsibility.md`](references/component-responsibility.md)
 
 ---
 
@@ -51,7 +52,7 @@ Badge.defaultProps = { tone: 'neutral' }
 
 Rules:
 
-- One responsibility per component; split when a component juggles two concerns.
+- Give each component one responsibility. Split when a component juggles two concerns and name the state owner for each concern. See [component responsibility](references/component-responsibility.md).
 - Components must be pure: no mutation of props, state or module-level values during render.
 - Name event props `onSomething`, handlers `handleSomething`.
 

@@ -41,6 +41,7 @@ Do **not** preload every file. Open at most 1–2 references that match the curr
 - Reactivity / refs / computed / watch → [`references/reactivity.md`](references/reactivity.md)
 - SFC structure / style / script blocks → [`references/sfc.md`](references/sfc.md)
 - Props, emits, v-model, slots → [`references/component-data-flow.md`](references/component-data-flow.md)
+- Component growth, ownership, review → [`references/component-responsibility.md`](references/component-responsibility.md)
 - Composable design → [`references/composables.md`](references/composables.md)
 - `defineProps` / macros → [`references/script-setup-macros.md`](references/script-setup-macros.md)
 - Newer Vue APIs → [`references/core-new-apis.md`](references/core-new-apis.md)
@@ -49,6 +50,7 @@ Do **not** preload every file. Open at most 1–2 references that match the curr
 
 For any non-trivial feature, map components first:
 - Each component has ONE clear responsibility.
+- Name the state owner and integration points for each component. See [component responsibility](references/component-responsibility.md).
 - Entry/root/route-view components are composition surfaces only — no feature logic inside.
 - For CRUD/list features: split into container + form + list/item + footer components.
 - Use feature folder layout: `components/<feature>/`, `composables/use<Feature>.ts`.

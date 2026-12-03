@@ -192,6 +192,7 @@ Technical approach and key decisions.
 5. **Performance** — Lazy loading? No unnecessary watchers? No memory leaks?
 6. **Security** — No XSS (`v-html`)? No secrets in code? Input validation?
 7. **DX** — Readable? Naming conventions? No dead code?
+8. **Responsibility** — Did this change add a state owner or integration point to an existing component? Is code behind a permanently off flag explained or removed?
 
 ### Review Etiquette
 

@@ -159,3 +159,4 @@ Extract to composable when **any** is true:
 - Component has both orchestration/state and substantial presentational markup.
 - Component has 3+ distinct UI sections.
 - Template block is repeated or could be reused.
+- A composable can serve as the state owner and handle the side effects that belong with that state. See [component responsibility](component-responsibility.md).

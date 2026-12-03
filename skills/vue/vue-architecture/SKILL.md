@@ -129,8 +129,8 @@ See [`references/folder-structure.md`](references/folder-structure.md) for the c
 ### 2.2 Splitting Rules
 
 - **One responsibility per component** — if you describe it with "and", split it.
-- **Max ~200 lines of `<script setup>`** — extract logic into composables.
-- **Max ~150 lines of `<template>`** — break into child components.
+- Growth in `<script setup>` is a signal to review state owners and integration points. See [component responsibility](../vue-core/references/component-responsibility.md).
+- Growth in `<template>` is a signal to review child component boundaries. See [component responsibility](../vue-core/references/component-responsibility.md).
 - **Never put API calls in presentational components.**
 - **Never put business logic in UI primitives.**
 
@@ -149,7 +149,7 @@ See [`references/component-patterns.md`](references/component-patterns.md) for t
 ### 3.1 When to Extract a Composable
 
 - Logic is reused across 2+ components.
-- Component script exceeds ~100 lines of business logic.
+- Growth in business logic is a signal to check whether a composable could own related state and side effects. See [component responsibility](../vue-core/references/component-responsibility.md).
 - Logic involves reactive state + watchers + lifecycle hooks.
 - You need to test business logic without mounting a component.
 
@@ -499,7 +499,7 @@ See [`references/team-standards.md`](references/team-standards.md) for PR standa
 | Anti-Pattern | Why It's Bad | Do Instead |
 |-------------|-------------|-----------|
 | Options API in new code | Inconsistent, no composable support | Composition API + `<script setup>` |
-| God component (500+ lines) | Untestable, unmaintainable | Split into container + children |
+| God component (several owners, integration points, fast growth) | Untestable, unmaintainable | Split into container + children |
 | API calls in components | Tight coupling, no reuse | API module → composable/store |
 | Destructuring `reactive()` | Breaks reactivity | Use `toRefs()` or `storeToRefs()` |
 | Global mutable state | Unpredictable, race conditions | Pinia stores |
