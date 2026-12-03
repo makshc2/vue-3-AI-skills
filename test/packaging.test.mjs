@@ -34,7 +34,9 @@ let packed
 function packFiles() {
   if (!packed) {
     const out = execFileSync('npm', ['pack', '--dry-run', '--json'], { cwd: ROOT, encoding: 'utf8' })
-    packed = JSON.parse(out)[0].files.map((f) => f.path)
+    // npm <=11 returns an array, npm 12 returns an object keyed by package name
+    const manifest = JSON.parse(out)
+    packed = (Array.isArray(manifest) ? manifest[0] : Object.values(manifest)[0]).files.map((f) => f.path)
   }
   return packed
 }
