@@ -2,8 +2,8 @@
   "version": 2,
   "change": "add-component-responsibility-guidance",
   "createdAt": "2026-12-03T17:24:06.579Z",
-  "updatedAt": "2026-12-03T19:32:42.005Z",
-  "archivedAt": null,
+  "updatedAt": "2026-12-03T19:33:48.774Z",
+  "archivedAt": "2026-12-03T19:33:48.774Z",
   "spend": {
     "inputTokens": 3863377,
     "outputTokens": 73783,
@@ -81,9 +81,9 @@
     }
   ],
   "totals": {
-    "sessions": 6,
-    "durationMs": 533629,
-    "leadTimeMs": 7715426,
+    "sessions": 7,
+    "durationMs": 534614,
+    "leadTimeMs": 7782195,
     "cloudSessions": 0
   },
   "phases": {
@@ -170,6 +170,25 @@
       "models": [
         "gpt-6.2-sol"
       ]
+    },
+    "archive": {
+      "sessions": 1,
+      "durationMs": 985,
+      "startedAt": "2026-12-03T19:33:47.789Z",
+      "endedAt": "2026-12-03T19:33:48.774Z",
+      "leadTimeMs": 985,
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "costUsd": null,
+      "costUsdEstimated": null,
+      "costUsdTotal": null,
+      "cacheReadTokens": null,
+      "cacheCreationTokens": null,
+      "agents": [
+        "Archiver"
+      ],
+      "models": []
     }
   },
   "sessions": [
@@ -525,6 +544,32 @@
       "runtime": "local",
       "agentId": "none",
       "model": "gpt-6.2-sol",
+      "platform": null,
+      "threadId": null,
+      "tasks": "8/8",
+      "sourceIds": [],
+      "sourceTotals": {},
+      "byModel": [],
+      "inputTokens": null,
+      "outputTokens": null,
+      "totalTokens": null,
+      "costUsd": null,
+      "ampCredits": null,
+      "costUsdEstimated": null,
+      "cacheReadTokens": null,
+      "cacheCreationTokens": null,
+      "spendSource": "unreported",
+      "costUsdTotal": null
+    },
+    {
+      "startedAt": "2026-12-03T19:33:47.789Z",
+      "endedAt": "2026-12-03T19:33:48.774Z",
+      "durationMs": 985,
+      "role": "Archiver",
+      "phase": "archive",
+      "runtime": "local",
+      "agentId": "none",
+      "model": null,
       "platform": null,
       "threadId": null,
       "tasks": "8/8",
