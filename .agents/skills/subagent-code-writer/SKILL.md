@@ -1,6 +1,6 @@
 ---
 name: subagent-code-writer
-description: Implementation specialist. ALWAYS use during /opsx:apply for one clearly scoped non-design task. Do NOT use to choose architecture, write OpenSpec artifacts, tests-only work, review code, or mark tasks.md checkboxes.
+description: Implementation specialist; ALWAYS use during /opsx:apply for one clearly scoped non-design task; Do NOT use to choose architecture, write OpenSpec artifacts, tests-only work, review code, or mark tasks.md checkboxes.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/code-writer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

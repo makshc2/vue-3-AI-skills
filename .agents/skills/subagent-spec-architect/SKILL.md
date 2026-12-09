@@ -1,6 +1,6 @@
 ---
 name: subagent-spec-architect
-description: OpenSpec planning specialist. ALWAYS use for /opsx:propose to create or update one change's proposal, design, delta specs, and tasks. Do NOT use to edit src/, implement tasks, run apply, or review its own artifacts.
+description: OpenSpec planning specialist; ALWAYS use for /opsx:propose to create or update one change's proposal, design, delta specs, and tasks; Do NOT use to edit src/, implement tasks, run apply, or review its own artifacts.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/spec-architect.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

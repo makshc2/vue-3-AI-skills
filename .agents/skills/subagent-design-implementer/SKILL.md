@@ -1,6 +1,6 @@
 ---
 name: subagent-design-implementer
-description: Pixel-accurate design-to-code specialist. ALWAYS use during /opsx:apply when a task has a design brief, Figma source, screenshot, or photo. Do NOT use for design intake, non-UI tasks, tests-only work, or tasks.md checkboxes.
+description: Pixel-accurate design-to-code specialist; ALWAYS use during /opsx:apply when a task has a design brief, Figma source, screenshot, or photo; Do NOT use for design intake, non-UI tasks, tests-only work, or tasks.md checkboxes.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/design-implementer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

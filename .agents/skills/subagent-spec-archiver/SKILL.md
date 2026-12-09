@@ -1,6 +1,6 @@
 ---
 name: subagent-spec-archiver
-description: OpenSpec completion fallback. Use ONLY when the `agent-orchestrator-kit archive` CLI is unavailable or failed for environmental reasons — /opsx:archive normally runs `npx agent-orchestrator-kit archive <name>` directly with no subagent. Do NOT use to implement features, alter product behavior, or archive incomplete work.
+description: OpenSpec completion fallback; Use ONLY when the `agent-orchestrator-kit archive` CLI is unavailable or failed for environmental reasons — /opsx:archive normally runs `npx agent-orchestrator-kit archive <name>` directly with no subagent; Do NOT use to implement features, alter product behavior, or archive incomplete work.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/spec-archiver.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

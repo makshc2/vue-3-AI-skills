@@ -1,6 +1,6 @@
 ---
 name: subagent-code-reviewer
-description: Post-implementation spec-compliance reviewer. Use on request or before a PR/MR, after code and tests exist. Do NOT use for the pre-apply /opsx:review gate, security review, general bug hunting, or file edits.
+description: Post-implementation spec-compliance reviewer; Use on request or before a PR/MR, after code and tests exist; Do NOT use for the pre-apply /opsx:review gate, security review, general bug hunting, or file edits.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/code-reviewer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

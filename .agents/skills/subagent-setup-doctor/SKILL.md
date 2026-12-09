@@ -1,6 +1,6 @@
 ---
 name: subagent-setup-doctor
-description: Agent-kit setup repair specialist. ALWAYS use for broken MCP, sync, generated IDE files, stale kit versions, verify:agents, or gate-check setup failures. Do NOT use for business code, feature implementation, or OpenSpec change content.
+description: Agent-kit setup repair specialist; ALWAYS use for broken MCP, sync, generated IDE files, stale kit versions, verify:agents, or gate-check setup failures; Do NOT use for business code, feature implementation, or OpenSpec change content.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/setup-doctor.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

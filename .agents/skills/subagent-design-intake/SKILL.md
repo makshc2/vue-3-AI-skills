@@ -1,6 +1,6 @@
 ---
 name: subagent-design-intake
-description: Design-source intake specialist. ALWAYS use for /opsx:design to turn Figma, screenshots, or photos into design-brief.md and local assets. Do NOT use to edit src/, implement UI, or write other OpenSpec artifacts.
+description: Design-source intake specialist; ALWAYS use for /opsx:design to turn Figma, screenshots, or photos into design-brief.md and local assets; Do NOT use to edit src/, implement UI, or write other OpenSpec artifacts.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/design-intake.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

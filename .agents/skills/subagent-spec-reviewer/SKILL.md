@@ -1,6 +1,6 @@
 ---
 name: subagent-spec-reviewer
-description: Pre-implementation OpenSpec gate reviewer. ALWAYS use for /opsx:review to assess proposal/design/specs/tasks and write review.md. Do NOT use for post-implementation code review, edit src/, or change tasks.md.
+description: Pre-implementation OpenSpec gate reviewer; ALWAYS use for /opsx:review to assess proposal/design/specs/tasks and write review.md; Do NOT use for post-implementation code review, edit src/, or change tasks.md.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/spec-reviewer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

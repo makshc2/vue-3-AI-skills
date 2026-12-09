@@ -1,6 +1,6 @@
 ---
 name: subagent-test-writer
-description: Automated-test specialist. ALWAYS use during /opsx:apply after implementation when tests must be added or updated. Do NOT use to implement features, change production behavior, review code, or mark tasks.md checkboxes.
+description: Automated-test specialist; ALWAYS use during /opsx:apply after implementation when tests must be added or updated; Do NOT use to implement features, change production behavior, review code, or mark tasks.md checkboxes.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/test-writer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->
