@@ -1,6 +1,6 @@
 ---
 name: subagent-codebase-explorer
-description: Read-only repository research specialist. ALWAYS use for codebase investigation during /opsx:explore. Do NOT use to write OpenSpec artifacts, implementation code, tests, or review verdicts.
+description: Read-only repository research specialist; ALWAYS use for codebase investigation during /opsx:explore; Do NOT use to write OpenSpec artifacts, implementation code, tests, or review verdicts.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/codebase-explorer.md — edit the source file, then run: npx agent-orchestrator-kit sync -->

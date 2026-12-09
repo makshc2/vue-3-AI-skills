@@ -1,6 +1,6 @@
 ---
 name: subagent-openspec-guide
-description: Read-only OpenSpec pipeline navigator. ALWAYS use for status, gate-failure, archive-readiness, or next-command questions. Do NOT use to execute a phase, edit files, or replace any stage specialist.
+description: Read-only OpenSpec pipeline navigator; ALWAYS use for status, gate-failure, archive-readiness, or next-command questions; Do NOT use to execute a phase, edit files, or replace any stage specialist.
 ---
 
 <!-- AUTO-GENERATED from .agents/subagents/openspec-guide.md — edit the source file, then run: npx agent-orchestrator-kit sync -->
